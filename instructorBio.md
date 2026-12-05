@@ -40,11 +40,11 @@ I learned as an IT instructor the best way to continually learn a subject is to 
 - 2026 - The Complete Combatant - Inner Game of Shooting
 - 2026 - USCCA - Range Safety Officer Course
 - 2026 - USCCA Firearms Instructor Development Course FIDC-001 
-- 2026 - Rochester Personal Defense - Run Your Gun
 - 2026 - Rochester Personal Defense - Handgun Combatives
 - 2026 - Commonwealth of Massachusetts - Basic Firearms Safety
 - 2026 - Rich Nance - Close Quarters Pistol 
 - 2026 - American Red Cross - Basic Life Support and First Aid for Severe Bleeding
+- 2025 - Rochester Personal Defense - Run Your Gun
 - 2025 - Tim Herron - Instructor Diagnostics and Development Course
 - 2025 - Sig Sauer Academy - Pistol Mounted Optics Instructor
 - 2025 - Rochester Personal Defense - Shotgun Master Program
