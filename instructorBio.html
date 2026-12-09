@@ -8,20 +8,24 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --navy:        #1a2535;
-      --steel:       #2e4057;
+      color-scheme: dark;
+      --navy:        #0e141d;
+      --steel:       #1f2d3d;
       --gold:        #c8963e;
-      --light:       #f5f5f0;
+      --bg:          #12161c;
+      --surface:     #1c232d;
+      --surface-alt: #222a35;
+      --heading:     #f0ece2;
       --white:       #ffffff;
-      --text:        #2d2d2d;
-      --muted:       #6b7280;
-      --border:      #ddd8ce;
+      --text:        #e4e4dc;
+      --muted:       #9aa3ad;
+      --border:      #2f3844;
       --photo-width: 200px; /* ← adjust to resize the photo */
     }
 
     body {
       font-family: Georgia, "Times New Roman", serif;
-      background: var(--light);
+      background: var(--bg);
       color: var(--text);
       line-height: 1.7;
     }
@@ -31,6 +35,7 @@
       background: linear-gradient(135deg, var(--navy) 0%, var(--steel) 100%);
       color: var(--white);
       padding: 3rem 2rem;
+      border-bottom: 1px solid var(--border);
     }
 
     .hero {
@@ -182,7 +187,7 @@
       font-weight: bold;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      color: var(--navy);
+      color: var(--heading);
       border-bottom: 2px solid var(--gold);
       padding-bottom: 0.4rem;
       margin-bottom: 1.25rem;
@@ -202,16 +207,16 @@
     }
 
     .phil-card {
-      background: var(--white);
+      background: var(--surface);
       border-left: 4px solid var(--gold);
       border-radius: 4px;
       padding: 0.9rem 1rem;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.35);
     }
 
     .phil-card .phil-name {
       font-weight: bold;
-      color: var(--navy);
+      color: var(--heading);
       display: block;
       margin-bottom: 0.2rem;
     }
@@ -231,7 +236,7 @@
     }
 
     .influences-table thead th {
-      background: var(--navy);
+      background: var(--steel);
       color: var(--white);
       text-align: left;
       padding: 0.65rem 1rem;
@@ -241,11 +246,11 @@
     }
 
     .influences-table tbody tr:nth-child(odd) {
-      background: var(--white);
+      background: var(--surface);
     }
 
     .influences-table tbody tr:nth-child(even) {
-      background: #eeeee8;
+      background: var(--surface-alt);
     }
 
     .influences-table tbody td {
@@ -256,7 +261,7 @@
 
     .influences-table tbody td:first-child {
       font-weight: bold;
-      color: var(--navy);
+      color: var(--heading);
       white-space: nowrap;
     }
 
@@ -268,8 +273,9 @@
     }
 
     .course-pill {
-      background: var(--navy);
-      color: var(--white);
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--gold);
       font-family: sans-serif;
       font-size: 0.82rem;
       padding: 0.4rem 0.85rem;
@@ -278,34 +284,34 @@
     }
 
     /* ── Training timeline ── */
+    .training-group {
+      display: grid;
+      grid-template-columns: 4rem 1fr;
+      gap: 1rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .training-group:last-child {
+      border-bottom: none;
+    }
+
+    .training-year {
+      font-family: sans-serif;
+      font-size: 1rem;
+      font-weight: bold;
+      color: var(--gold);
+      line-height: 1.6;
+    }
+
     .training-list {
       list-style: none;
     }
 
     .training-list li {
-      display: flex;
-      gap: 1rem;
-      padding: 0.45rem 0;
-      border-bottom: 1px solid var(--border);
       font-family: sans-serif;
       font-size: 0.9rem;
-      align-items: baseline;
-    }
-
-    .training-list li:last-child {
-      border-bottom: none;
-    }
-
-    .training-year {
-      flex-shrink: 0;
-      width: 3rem;
-      font-weight: bold;
-      color: var(--gold);
-      font-size: 0.85rem;
-    }
-
-    .training-detail {
-      color: var(--text);
+      padding: 0.15rem 0;
     }
 
     /* ── Community ── */
@@ -364,7 +370,7 @@
       <p class="contact">
         <a href="mailto:eric@andersmathiesen.com">eric@andersmathiesen.com</a>
         <span class="contact-sep">&middot;</span>
-        <a href="tel:+1 315.406.4100">+1 315.406.4100</a>
+        <a href="tel:+13154064100">+1 315.406.4100</a>
         <span class="contact-sep">&middot;</span>
         <span>Syracuse, NY</span>
       </p>
@@ -496,42 +502,75 @@
   <!-- Training Experience -->
   <section class="section">
     <h2 class="section-title">Training Experience</h2>
-    <ul class="training-list">
-      <li><span class="training-year">2026</span><span class="training-detail">The Complete Combatant – Reactionary Zones</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">Sig Sauer Academy – Steel Frenzy</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">Sig Sauer Academy – Reflexive Shooting II</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">The Complete Combatant – Inner Game of Shooting</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">USCCA – Range Safety Officer Course</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">USCCA – Firearms Instructor Development Course FIDC-001</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">Rochester Personal Defense – Handgun Combatives</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">Commonwealth of Massachusetts – Basic Firearms Safety</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">Rich Nance – Close Quarters Pistol</span></li>
-      <li><span class="training-year">2026</span><span class="training-detail">American Red Cross – Basic Life Support and First Aid for Severe Bleeding</span></li>
-      <li><span class="training-year">2025</span><span class="training-detail">Rochester Personal Defense – Run Your Gun</span></li>
-      <li><span class="training-year">2025</span><span class="training-detail">Tim Herron – Instructor Diagnostics and Development Course</span></li>
-      <li><span class="training-year">2025</span><span class="training-detail">Sig Sauer Academy – Pistol Mounted Optics Instructor</span></li>
-      <li><span class="training-year">2025</span><span class="training-detail">Rochester Personal Defense – Shotgun Master Program</span></li>
-      <li><span class="training-year">2024</span><span class="training-detail">Sig Sauer Academy – Low Light Operator</span></li>
-      <li><span class="training-year">2024</span><span class="training-detail">Rochester Personal Defense – Handgun Combatives</span></li>
-      <li><span class="training-year">2024</span><span class="training-detail">Rangemaster – Instructor Development</span></li>
-      <li><span class="training-year">2023</span><span class="training-detail">Rochester Personal Defense – UT / FL Multi-state Permit Course</span></li>
-      <li><span class="training-year">2023</span><span class="training-detail">USCCA – Certified Firearms Instructor, Concealed Carry &amp; Home Defense</span></li>
-      <li><span class="training-year">2023</span><span class="training-detail">Sig Sauer Academy – Reflexive Shooting</span></li>
-      <li><span class="training-year">2023</span><span class="training-detail">Rochester Personal Defense – Handgun Master Alumni Sessions</span></li>
-      <li><span class="training-year">2023</span><span class="training-detail">Rochester Personal Defense – Force on Force</span></li>
-      <li><span class="training-year">2023</span><span class="training-detail">Rochester Personal Defense – Dave Spaulding's Great F—ing Shooting Course</span></li>
-      <li><span class="training-year">2023</span><span class="training-detail">Modern Samurai Project – Red Dot Pistol Fundamentals and Performance</span></li>
-      <li><span class="training-year">2023</span><span class="training-detail">Ed Monk – Active Shooter Response</span></li>
-      <li><span class="training-year">2022</span><span class="training-detail">USPSA National Range Officer Institute – Training and Certification</span></li>
-      <li><span class="training-year">2022</span><span class="training-detail">Rochester Personal Defense – Handgun Master Program</span></li>
-      <li><span class="training-year">2022</span><span class="training-detail">Rochester Personal Defense – NRA Pistol Instructor Certification</span></li>
-      <li><span class="training-year">2022</span><span class="training-detail">Rochester Personal Defense – Article 35 Use of Force Instructor's Seminar</span></li>
-      <li><span class="training-year">2021</span><span class="training-detail">Rochester Personal Defense – USCCA Handgun Basics</span></li>
-      <li><span class="training-year">2021</span><span class="training-detail">Rochester Personal Defense – USCCA Concealed Carry 1</span></li>
-      <li><span class="training-year">2021</span><span class="training-detail">Rochester Personal Defense – NRA Range Safety Officer Certification</span></li>
-      <li><span class="training-year">2021</span><span class="training-detail">Rochester Personal Defense – Civilian Response to Trauma</span></li>
-      <li><span class="training-year">2010</span><span class="training-detail">Coker's Karate School – Purple Belt 1st Shichi-kyu, Okinawan Goju-Ryu Karate-Do</span></li>
-    </ul>
+    <div class="training-group">
+      <h3 class="training-year">2026</h3>
+      <ul class="training-list">
+        <li>The Complete Combatant – Reactionary Zones</li>
+        <li>Sig Sauer Academy – Steel Frenzy</li>
+        <li>Sig Sauer Academy – Reflexive Shooting II</li>
+        <li>The Complete Combatant – Inner Game of Shooting</li>
+        <li>USCCA – Range Safety Officer Course</li>
+        <li>USCCA – Firearms Instructor Development Course FIDC-001</li>
+        <li>Rochester Personal Defense – Handgun Combatives</li>
+        <li>Commonwealth of Massachusetts – Basic Firearms Safety</li>
+        <li>Rich Nance – Close Quarters Pistol</li>
+        <li>American Red Cross – Basic Life Support and First Aid for Severe Bleeding</li>
+      </ul>
+    </div>
+    <div class="training-group">
+      <h3 class="training-year">2025</h3>
+      <ul class="training-list">
+        <li>Rochester Personal Defense – Run Your Gun</li>
+        <li>Tim Herron – Instructor Diagnostics and Development Course</li>
+        <li>Sig Sauer Academy – Pistol Mounted Optics Instructor</li>
+        <li>Rochester Personal Defense – Shotgun Master Program</li>
+      </ul>
+    </div>
+    <div class="training-group">
+      <h3 class="training-year">2024</h3>
+      <ul class="training-list">
+        <li>Sig Sauer Academy – Low Light Operator</li>
+        <li>Rochester Personal Defense – Handgun Combatives</li>
+        <li>Rangemaster – Instructor Development</li>
+      </ul>
+    </div>
+    <div class="training-group">
+      <h3 class="training-year">2023</h3>
+      <ul class="training-list">
+        <li>Rochester Personal Defense – UT / FL Multi-state Permit Course</li>
+        <li>USCCA – Certified Firearms Instructor, Concealed Carry &amp; Home Defense</li>
+        <li>Sig Sauer Academy – Reflexive Shooting</li>
+        <li>Rochester Personal Defense – Handgun Master Alumni Sessions</li>
+        <li>Rochester Personal Defense – Force on Force</li>
+        <li>Rochester Personal Defense – Dave Spaulding's Great F—ing Shooting Course</li>
+        <li>Modern Samurai Project – Red Dot Pistol Fundamentals and Performance</li>
+        <li>Ed Monk – Active Shooter Response</li>
+      </ul>
+    </div>
+    <div class="training-group">
+      <h3 class="training-year">2022</h3>
+      <ul class="training-list">
+        <li>USPSA National Range Officer Institute – Training and Certification</li>
+        <li>Rochester Personal Defense – Handgun Master Program</li>
+        <li>Rochester Personal Defense – NRA Pistol Instructor Certification</li>
+        <li>Rochester Personal Defense – Article 35 Use of Force Instructor's Seminar</li>
+      </ul>
+    </div>
+    <div class="training-group">
+      <h3 class="training-year">2021</h3>
+      <ul class="training-list">
+        <li>Rochester Personal Defense – USCCA Handgun Basics</li>
+        <li>Rochester Personal Defense – USCCA Concealed Carry 1</li>
+        <li>Rochester Personal Defense – NRA Range Safety Officer Certification</li>
+        <li>Rochester Personal Defense – Civilian Response to Trauma</li>
+      </ul>
+    </div>
+    <div class="training-group">
+      <h3 class="training-year">2010</h3>
+      <ul class="training-list">
+        <li>Coker's Karate School – Purple Belt 1st Shichi-kyu, Okinawan Goju-Ryu Karate-Do</li>
+      </ul>
+    </div>
   </section>
 
   <!-- Community Involvement -->
