@@ -227,6 +227,48 @@
       font-family: sans-serif;
     }
 
+    /* ── Certification cards ── */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .cert-card {
+      background: var(--surface);
+      border-left: 4px solid var(--gold);
+      border-radius: 4px;
+      padding: 0.7rem 1rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.35);
+    }
+
+    .cert-name {
+      display: block;
+      font-weight: bold;
+      color: var(--heading);
+    }
+
+    .cert-meta {
+      display: block;
+      font-family: sans-serif;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .cert-group-title {
+      font-family: sans-serif;
+      font-size: 0.8rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 0.6rem;
+    }
+
+    .cert-grid + .cert-group-title {
+      margin-top: 1.25rem;
+    }
+
     /* ── Influences table ── */
     .influences-table {
       width: 100%;
@@ -403,6 +445,27 @@
 </header>
 
 <main>
+
+  <!-- Certifications -->
+  <section class="section">
+    <h2 class="section-title">Certifications</h2>
+    <h3 class="cert-group-title">Firearms Instruction &amp; Range Safety</h3>
+    <div class="cert-grid">
+      <div class="cert-card"><span class="cert-name">Certified Pistol Instructor</span><span class="cert-meta">NRA &middot; 2022</span></div>
+      <div class="cert-card"><span class="cert-name">Certified Firearms Instructor, Concealed Carry &amp; Home Defense Fundamentals</span><span class="cert-meta">USCCA &middot; 2023</span></div>
+      <div class="cert-card"><span class="cert-name">Firearms Instructor (Pistol)</span><span class="cert-meta">Rangemaster &middot; 2024</span></div>
+      <div class="cert-card"><span class="cert-name">Range Safety Officer</span><span class="cert-meta">NRA &middot; 2021</span></div>
+      <div class="cert-card"><span class="cert-name">Range Safety Officer</span><span class="cert-meta">USCCA &middot; 2026</span></div>
+      <div class="cert-card"><span class="cert-name">Range Officer</span><span class="cert-meta">USPSA NROI &middot; 2022</span></div>
+    </div>
+    <h3 class="cert-group-title">Medical, Emergency &amp; Communications</h3>
+    <div class="cert-grid">
+      <div class="cert-card"><span class="cert-name">BLS &amp; First Aid for Severe Bleeding</span><span class="cert-meta">American Red Cross &middot; 2026</span></div>
+      <div class="cert-card"><span class="cert-name">Opioid Overdose Prevention &amp; Naloxone Administration</span><span class="cert-meta">Oswego County Health Department &middot; 2026</span></div>
+      <div class="cert-card"><span class="cert-name">ICS, NIMS &amp; Active Shooter (IS-100/200/700/907)</span><span class="cert-meta">FEMA Emergency Management Institute &middot; 2022&ndash;2026</span></div>
+      <div class="cert-card"><span class="cert-name">Amateur Radio License, Extra Class (KD2YVA)</span><span class="cert-meta">FCC &middot; 2026</span></div>
+    </div>
+  </section>
 
   <!-- Bio -->
   <section class="section bio">
